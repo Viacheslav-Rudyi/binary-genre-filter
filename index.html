@@ -1,0 +1,50 @@
+<!doctype html>
+<html>
+  <head>
+    <title>This is the title of the webpage!</title>
+	<style>
+		th, td {
+			border-right: 1px solid black;
+			padding: 0px 20px;
+		}
+		table {
+			border-bottom: 1px solid black;
+		}
+		#filter {
+			margin: 20px 0;
+		}
+	</style>
+  </head>
+  <body>
+	<table id="all">
+		<tr>
+			<th>Title</th>
+			<th>Genres</th>
+			<th>Genres binary</th>
+		</tr>
+	</table>
+	<div id="filter">
+		<select name="genre1" id="" class="s"></select>
+		<select name="genre2" id="" class="s"></select>
+		<select name="genre3" id="" class="s"></select>
+	</div>
+	<p id="filterBinary" style="margin: 20px 0;">filter binary: 0</p>
+	<h3>Full match (all selected genres apply):</h3>
+	<table id="result">
+		<tr>
+			<th>Title</th>
+			<th>Genres</th>
+			<th>Genres binary</th>
+		</tr>
+	</table>
+	<h3>Partial match (at least one of selected genres apply):</h3>
+	<table id="partial_result">
+		<tr>
+			<th>Title</th>
+			<th>Genres</th>
+			<th>Genres binary</th>
+		</tr>
+	</table>
+	<script src="main.js"></script>
+  </body>
+</html>
